@@ -1,0 +1,350 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="hero">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+                <h1>Hi, I'm Vajeeh K</h1>
+
+                <h3 id="typing"></h3>
+
+                <p>
+                    Passionate Python Full Stack Developer
+                    building modern web applications using
+                    Django, HTML, CSS, Bootstrap and JavaScript.
+                </p>
+
+                <a href="#projects" class="btn btn-primary">
+                    View Projects
+                </a>
+                <a href="{% static 'resume/python_full_stack_resume vajeeh.pdf' %}"
+   target="_blank"
+   class="btn btn-success">
+   <i class="fas fa-file-pdf"></i>
+   View Resume
+</a>
+
+                <a href="{% static 'resume/python_full_stack_resume vajeeh.pdf' %}"
+   class="btn btn-primary"
+   download>
+   Download Resume
+</a>
+            </div>
+
+            <div class="col-md-6 text-center">
+                <img src="{% static 'images/python.jpg' %}"
+                     class="profile-img"
+                     alt="Profile Image">
+            </div>
+
+        </div>
+    </div>
+</section>
+<section id="about" class="py-5" data-aos="fade-up">
+    <div class="container">
+
+        <h2 class="text-center mb-5">About Me</h2>
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-5 text-center mb-4">
+                <img src="{% static 'images/vajeeh.jpeg' %}"
+                     alt="About Me"
+                     class="img-fluid about-img">
+            </div>
+
+            <div class="col-lg-7">
+
+                <h3 class="mb-3">
+                    Python Full Stack Developer
+                </h3>
+
+                <p>
+    I enjoy developing modern web solutions, solving real-world
+    problems, and continuously learning new technologies to
+    improve my skills. My goal is to create efficient,
+    user-friendly applications that provide excellent user
+    experiences.
+</p>
+
+                
+    </div>
+    <div class="social-icons text-center mt-4">
+
+    <a href="https://github.com/vajeehh" target="_blank">
+        <i class="fab fa-github"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/in/vajeeh-k" target="_blank">
+        <i class="fab fa-linkedin"></i>
+    </a>
+
+    <a href="https://www.instagram.com/vajieehh" target="_blank">
+        <i class="fab fa-instagram"></i>
+    </a>
+
+</div>
+</section>
+<section id="skills" class="py-5 bg-light">
+    <div class="container">
+
+        <h2 class="text-center mb-5">Technical Skills</h2>
+
+        <div class="row">
+
+            <div class="col-md-3 mb-4">
+                <div class="skill-card text-center">
+                    <i class="fab fa-python"></i>
+                    <h5>Python</h5>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div class="skill-card text-center">
+                    <i class="fas fa-server"></i>
+                    <h5>Django</h5>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div class="skill-card text-center">
+                    <i class="fab fa-js"></i>
+                    <h5>JavaScript</h5>
+                </div>
+            </div>
+
+            <div class="col-md-3 mb-4">
+                <div class="skill-card text-center">
+                    <i class="fab fa-bootstrap"></i>
+                    <h5>Bootstrap</h5>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<section id="strengths" class="py-5">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2>Professional Strengths</h2>
+            <p class="text-muted">
+                Key qualities that help me deliver high-quality solutions and work effectively in professional environments.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="strength-card">
+                    <i class="fas fa-lightbulb"></i>
+                    <h5>Problem Solving</h5>
+                    <p>Strong analytical mindset with the ability to identify challenges and develop efficient solutions.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="strength-card">
+                    <i class="fas fa-comments"></i>
+                    <h5>Communication</h5>
+                    <p>Clear and effective communication with clients, team members, and stakeholders.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="strength-card">
+                    <i class="fas fa-users"></i>
+                    <h5>Collaboration</h5>
+                    <p>Comfortable working in team environments and contributing to shared project goals.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="strength-card">
+                    <i class="fas fa-book-open"></i>
+                    <h5>Continuous Learning</h5>
+                    <p>Committed to learning new technologies and improving technical expertise.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="strength-card">
+                    <i class="fas fa-clock"></i>
+                    <h5>Time Management</h5>
+                    <p>Ability to prioritize tasks, manage deadlines, and maintain productivity.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="strength-card">
+                    <i class="fas fa-rocket"></i>
+                    <h5>Adaptability</h5>
+                    <p>Quickly adapting to new tools, frameworks, and project requirements.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<section class="py-5">
+    <div class="container">
+
+        <h2 class="text-center mb-5">What I Do</h2>
+
+        <div class="row text-center">
+
+            <div class="col-md-4">
+                <div class="card p-4 shadow">
+                    <i class="fas fa-code fa-3x text-primary mb-3"></i>
+                    <h4>Web Development</h4>
+                    <p>Building responsive and scalable web applications.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-4 shadow">
+                    <i class="fas fa-server fa-3x text-primary mb-3"></i>
+                    <h4>Backend Development</h4>
+                    <p>Creating powerful Django backend systems and APIs.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-4 shadow">
+                    <i class="fas fa-database fa-3x text-primary mb-3"></i>
+                    <h4>Database Design</h4>
+                    <p>Designing efficient database structures and models.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<section id="contact" class="py-5 bg-light">
+<div class="card shadow border-0 p-4 contact-info">
+
+    <h4 class="mb-3">
+        <i class="fas fa-handshake"></i>
+        Let's Work Together
+    </h4>
+
+    <p>
+        I am currently open to internship opportunities,
+        freelance projects, and full-time roles in Python
+        Full Stack Development.
+    </p>
+
+    <hr>
+
+    <p>
+        <i class="fas fa-user"></i>
+        <strong>Name:</strong> Vajeeh K
+    </p>
+
+    <p>
+        <i class="fas fa-envelope"></i>
+        <strong>Email:</strong> vjholdvnb@gmail.com
+    </p>
+
+    <p>
+        <i class="fas fa-phone"></i>
+        <strong>Phone:</strong> +91 7902378707
+    </p>
+
+    <p>
+        <i class="fas fa-location-dot"></i>
+        <strong>Location:</strong> Kerala, India
+    </p>
+
+</div>
+</section>
+
+<section id="projects" class="py-5">
+
+<div class="container">
+
+<h2 class="text-center mb-5">
+Projects
+</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+<div class="card project-card shadow">
+
+
+
+<div class="card-body">
+
+<h5>MenVerse</h5>
+
+<p>
+E-Commerce Platform using Django.
+</p>
+
+<a href="https://github.com/vajeehh/e_commerce.git" class="btn btn-primary">
+GitHub
+</a>
+
+</div>
+
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card project-card shadow">
+
+
+
+<div class="card-body">
+
+<h5>TODO list</h5>
+
+<p>
+ TODO
+</p>
+
+<a href="https://github.com/vajeehh/todo.git" class="btn btn-primary">
+GitHub
+</a>
+
+</div>
+
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card project-card shadow">
+
+
+<div class="card-body">
+
+<h5>SMS</h5>
+
+<p>
+Student Management System.
+</p>
+
+<a href="https://github.com/vajeehh/student_api.git" class="btn btn-primary">
+GitHub
+</a>
+
+</div>
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+{% endblock %}
